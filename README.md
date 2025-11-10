@@ -1,4 +1,4 @@
-# Capstone 3: Full-Stack E-Commerce Web Application
+# Full-Stack E-Commerce Web Application
 
 A complete full-stack e-commerce platform developed as part of Capstone 3 for Zuitt.  
 The project features both **user** and **admin** functionalities, including authentication, product catalog management, cart operations, and order tracking — all powered by a RESTful API hosted on AWS.
@@ -22,15 +22,6 @@ The project features both **user** and **admin** functionalities, including auth
 ## Overview
 The **E-Commerce Web App** is a single-page application (SPA) designed to simulate an online retail system.  
 Users can register, browse products, manage their cart, and place orders. Admins can manage product listings, view all orders, and control product availability.
-
----
-
-## Passing Criteria
-- All listed requirements are fully implemented and working.
-- Capstone project must be **hosted via AWS**.
-- Proper routing and dynamic rendering based on user roles.
-- Register/Login pages are restricted for authenticated users.
-- Admin users cannot add products to cart.
 
 ---
 
@@ -117,6 +108,5 @@ Accessible via `/products` when logged in as an **Admin**.
 - Admin can view **all orders made by all users**, grouped by user email.
 
 Author
-
-1. Richard De Los Trinos
-2. Rydel Anne Laforteza
+- Richard De Los Trinos
+- Rydel Anne Laforteza
